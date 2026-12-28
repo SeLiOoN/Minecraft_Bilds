@@ -84,17 +84,19 @@ body {
             font-size: 25px;
             letter-spacing: 3px;
             cursor: pointer;
-            box-shadow: 0 5px 0 rgba(0, 0, 0, 0.827);
+            box-shadow: 0 3px 0 rgb(0, 0, 0);
+            position: relative;
+            top: 0;
         }
 
         .download-button:hover {
-            transform: translateY(-2px);
-            box-shadow: 0 7px 0 rgba(0, 0, 0, 0.827);
+            top: -2px;
+            box-shadow: 0 5px 0 rgb(0, 0, 0);
         }
 
         .download-button:active {
-            transform: translateY(5px);
-            box-shadow: 0 1px 0 rgba(0, 0, 0, 0.827);
+            box-shadow: 0 1px 0 rgb(0, 0, 0);
+            top: 5px;
         }
     }
 }
